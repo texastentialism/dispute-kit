@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "dispute-kit",
+  "description": "A Claude Code plugin for consumer disputes: warranty, refund, and goodwill claims, plus an adversarial pre-send review agent.",
+  "owner": {
+    "name": "texastentialism",
+    "url": "https://github.com/texastentialism"
+  },
+  "plugins": [
+    {
+      "name": "dispute-kit",
+      "source": "./",
+      "description": "Work a warranty, refund, or goodwill claim from proof to letter, and review any dispute letter as the other side would before you send it.",
+      "category": "productivity"
+    }
+  ]
+}

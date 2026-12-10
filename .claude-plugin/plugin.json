@@ -1,0 +1,14 @@
+{
+  "name": "dispute-kit",
+  "displayName": "Dispute Kit",
+  "version": "0.1.0",
+  "description": "Consumer disputes: work a warranty, refund, or goodwill claim from proof to letter, and review any dispute letter as the other side would before you send it.",
+  "author": {
+    "name": "texastentialism",
+    "url": "https://github.com/texastentialism"
+  },
+  "homepage": "https://github.com/texastentialism/dispute-kit",
+  "repository": "https://github.com/texastentialism/dispute-kit",
+  "license": "MIT",
+  "keywords": ["consumer", "dispute", "warranty", "refund", "claims", "negotiation"]
+}
