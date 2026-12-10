@@ -62,7 +62,7 @@ class Agent(unittest.TestCase):
 
     def test_example_review_has_every_output_section(self):
         review = " ".join(headings(EXAMPLE / "review.md")).lower()
-        for section in ["danger", "predicted reply", "per-ask table", "surgical edits",
+        for section in ["danger", "predicted reply", "per-ask table", "suggested edits",
                         "reserve list", "unverified"]:
             self.assertIn(section, review)
 

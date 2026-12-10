@@ -154,20 +154,20 @@ A claim is a small project, not a single email. Keep the claim record open as a 
   same claims and defenses they have against the seller
   ([12 CFR 1026.12](https://www.consumerfinance.gov/rules-policy/regulations/1026/12/)). Its text
   sets no 60-day window. The conditions:
-  - the user made a good-faith attempt to resolve it with the seller first (no special
-    procedure; they don't have to go to the manufacturer);
-  - the purchase was over $50 and made in the same state as the cardholder's current designated
+  - The user made a good-faith attempt to resolve it with the seller first (no special
+    procedure; they don't have to go to the manufacturer).
+  - The purchase was over $50 and made in the same state as the cardholder's current designated
     address or within 100 miles of it (where an online or phone order "occurs" is a question of
     state law). Both limits are waived when the seller is the card issuer, controls it, is
     controlled by it or under common control with it, is a franchised dealer in the issuer's
     products or services, or got the order through a mail solicitation the issuer made or took
-    part in;
-  - it covers only the amount of credit outstanding for that purchase when the user first notifies
+    part in.
+  - It covers only the amount of credit outstanding for that purchase when the user first notifies
     the issuer or seller. For this right, payments and credits count first against amounts other
     than the disputed purchase (official comment 12(c)-4), so a carried balance can leave the
     purchase outstanding even after months of payments. Ask the issuer for the figure. A user who
     has already paid the disputed amount loses this right (official comment 12(c)-1).
-  - it applies to credit cards, not debit cards, and the underlying claim (for example, an implied
+  - It applies to credit cards, not debit cards, and the underlying claim (for example, an implied
     warranty) must be valid under state law.
 
   So for an older purchase, don't tell the user the card route is closed because 60 days have

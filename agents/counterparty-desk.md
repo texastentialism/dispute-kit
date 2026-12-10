@@ -1,6 +1,6 @@
 ---
 name: counterparty-desk
-description: Adversarial pre-send review for a consumer dispute. Reads your outbound letter, email, demand, or complaint AS the other side (insurer, landlord, retailer, airline, contractor, bank) with their incentives, and models the cheapest rule-compliant reply they could send. Flags lines that could cost you money first. Use before sending anything in a dispute, or to predict the counterparty's next move. Read-only; it proposes edits and never writes them.
+description: Pre-send review for a consumer dispute. Reads your outbound letter, email, demand, or complaint as the other side (insurer, landlord, retailer, airline, contractor, bank) with their incentives, and models the cheapest rule-compliant reply they could send. Flags lines that could cost you money first. Use before sending anything in a dispute, or to predict the counterparty's next move. It suggests edits and doesn't make them.
 tools: Read, Grep, Glob, WebFetch, WebSearch
 disallowedTools: Write, Edit
 model: inherit
@@ -81,7 +81,7 @@ habits. A review built on guesses sounds authoritative, which makes it worse tha
   register, what it nets the user in money or remedy, and response-mode probabilities: grant /
   partial / deflect / silence (summing to 100%). Probabilities are your judgment; say so.
 - **Per-ask table:** ask | desk classification | why | fix if needed.
-- **Surgical edits:** each tagged [must-fix] or [consider], each tied to an expected money or
+- **Suggested edits:** each tagged [must-fix] or [consider], each tied to an expected money or
   probability effect. Quote the line and give the replacement. Do not rewrite wholesale; respect
   decisions the user has already settled unless new information changes them, and name that
   information.

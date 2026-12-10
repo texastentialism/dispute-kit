@@ -1,25 +1,20 @@
 # dispute-kit
 
-> Read your letter the way the other side will, before you send it.
-
-A [Claude Code](https://claude.com/claude-code) plugin for consumer disputes. One skill works a
-warranty, refund, recall, or goodwill claim from proof of purchase to a sendable letter. One agent
-reviews any dispute letter as the counterparty's desk would read it: it flags lines that could
-cost you money, predicts the cheapest reply they can send while staying inside the rules, and
-sorts every ask by how easily they can grant, stall, or refuse it.
+> A Claude Code plugin that works a warranty, refund, or goodwill claim into a letter, then reviews the letter as the company's claims staff would read it.
 
 ## What's Inside
 
 - **`skills/consumer-claim/`**: a six-step claim workflow. Find proof of purchase in your own
   records, read the actual warranty terms, choose between an entitlement letter (in warranty) and
   a goodwill letter (out of warranty), draft it, track follow-ups, and escalate one rung at a time.
-  It reports "not found" and "not checked" separately, so a missing search never reads as a clean
-  result.
-- **`agents/counterparty-desk.md`**: the adversarial pre-send reviewer. Works for any counterparty:
+  It reports "not found" and "not checked" separately, so you can tell a search that found nothing
+  from one that never ran.
+- **`agents/counterparty-desk.md`**: a reviewer to run before you send. It flags lines that could
+  cost you money, predicts the cheapest reply the other side can send while staying inside the
+  rules, and sorts every ask by how easily they can grant, stall, or refuse it. Works for any counterparty:
   insurer, landlord, retailer, airline, contractor, bank. Output: DANGER lines first, the
-  predicted reply with response-mode probabilities, a per-ask table, surgical edits, a list of
-  what to hold in reserve, and everything it could not verify. It is read-only and never edits
-  your draft.
+  predicted reply with response-mode probabilities, a per-ask table, suggested edits, a list of
+  what to hold in reserve, and everything it could not verify. It doesn't edit your draft.
 - **`templates/counterparty-profile.md`**: the intake form the agent reads: who you're dealing
   with and what they're measured on, where your records are, the rules that govern the dispute,
   and the counterparty's habits from past letters.
@@ -71,15 +66,15 @@ Review a letter before you send it:
    `@agent-dispute-kit:counterparty-desk`.
 3. Apply the [must-fix] edits, decide on the [consider] ones, and keep the reserve list for the
    next round.
-4. After each reply, update the profile's "Observed Habits" section. The reviews get sharper as
-   the record grows.
+4. After each reply, update the profile's "Observed Habits" section. Later reviews use those habits
+   to predict the reply.
 
 To see what a review looks like first, read `examples/deposit-dispute/review.md`.
 
 ## Limits
 
-This kit drafts and reviews letters. It isn't legal advice, and it doesn't know the law where you
-live unless you or a primary source tell it. It marks every legal rule it couldn't verify. Before
+This kit drafts and reviews letters and isn't legal advice. It knows the law where you live only
+from what you or a primary source tell it, and it marks every legal rule it couldn't verify. Before
 you file in court, sign a release, or rely on a statutory deadline, check the rule for your
 jurisdiction.
 
@@ -94,7 +89,7 @@ read-only, every file the agent and skill reference exists, and the example matc
 The unit tests also check that the marketplace entry and `plugin.json` use the same plugin name,
 which `claude plugin validate .` does not catch. Run both.
 
-## How It Was Built
+## Credits
 
 Built with Claude Code.
 

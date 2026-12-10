@@ -67,7 +67,7 @@ deflect 30% / silence or route to counsel 13%.
 | Split the difference (offered) | Grantable cheaply | Accepting costs them $580 less the $75 offset and ends the small-claims risk; it is the cheapest close available to them | Delete the offer |
 | Answer by Friday (implied) | Deflectable | Shorter than their normal reply time | Give 14 days and a calendar date |
 
-## Surgical Edits
+## Suggested Edits
 
 - [must-fix] Delete "I know I paid rent late in March, but I hope you'll be reasonable about
   this." Effect: removes a $75 offset and the "you also owe us" framing.
